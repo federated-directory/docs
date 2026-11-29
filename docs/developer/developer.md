@@ -29,5 +29,3 @@ Federated Directory comes with a great set of API's. Use it to integrate the use
 Explore our [Interactive API Reference](/developer/api-reference) to see what's possible, or follow our [Getting started](/developer/getting-started) guide to begin your integration. The raw OpenAPI 3.x specification behind that reference is also available directly at [`/swagger.json`](/swagger.json), for tooling or automated consumption.
 
 Sign up for a free development environment and get started today.
-
-Contact us at <a href="mailto:help@federated.directory">help@federated.directory</a> if you have any questions or want to discuss your scenario.

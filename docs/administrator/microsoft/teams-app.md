@@ -50,7 +50,7 @@ As an administrator: If you would like to deploy our Teams app in your organizat
 ## Opening
 
 The app can be opened in the web and app versions of Microsoft Teams, Outlook and Microsoft 365. On your desktop or on your mobile (Android & IOS).
-If your administrator enabled [authentication with a Microsoft account](/administrator/microsoft), you will log in automatically.
+If your administrator enabled [authentication with a Microsoft account](/administrator/microsoft/entra-id), you will log in automatically.
 
 ### On your desktop
 

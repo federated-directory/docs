@@ -81,8 +81,8 @@ To fill a directory, you can choose one of two options:
 
 If your company owns a corporate address book, you can provision it to directory with all the users becoming available to you automatically. We have turnkey integrations with following systems:
 
-- [Google](/administrator/google)
-- [Microsoft 365 / Entra ID](/administrator/microsoft)
+- [Google](/administrator/google/workspace)
+- [Microsoft 365 / Entra ID](/administrator/microsoft/entra-id)
 - [OneLogin](/administrator/onelogin)
 - [Okta](/administrator/okta)
 
@@ -150,12 +150,12 @@ Authentication method defines the way your users will log in to Federated Direct
     <tr>
     <td><img style="width: 40px;   display:inline;" src="/images/directories-introduction-azure.svg" alt="Microsoft accounts"/> </td>
     <td>Microsoft accounts</td>
-    <td>Users will log in with their Microsoft account. The same set of credentials they use to log in to Microsoft 365 and other applications that are integrated with Microsoft Entra ID. <a href="/administrator/microsoft">Setup authentication with Microsoft accounts</a></td>
+    <td>Users will log in with their Microsoft account. The same set of credentials they use to log in to Microsoft 365 and other applications that are integrated with Microsoft Entra ID. <a href="/administrator/microsoft/entra-id">Setup authentication with Microsoft accounts</a></td>
   </tr>
     <tr>
     <td><img style="width: 40px;   display:inline;" src="/images/directories-introduction-gsuite.svg" alt="Google accounts"/> </td>
     <td>Google accounts</td>
-    <td>Users will log in with their Google account. The same set of credentials they use to log in to their Google Workspace services and other applications that are integrated with Google Cloud Identity. <a href="/administrator/google">Setup authentication with Google accounts</a></td>
+    <td>Users will log in with their Google account. The same set of credentials they use to log in to their Google Workspace services and other applications that are integrated with Google Cloud Identity. <a href="/administrator/google/workspace">Setup authentication with Google accounts</a></td>
   </tr>
      <tr>
     <td><img style="width: 40px;   display:inline;" src="/images/directories-introduction-oidc.svg" alt="Connect your own IDP through a OpenID Connect connection"/> </td>

@@ -71,8 +71,8 @@ The setup of your Federated Directory consists out of a few steps.
 
 After you sign up, your Federated Directory will only contain your user account. There are multiple ways to import the contact data of your current corporate address book. You can create the users manually or upload a CSV file but you can also sync the data directly from:
 
-- [Google](./administrator/google)
-- [Microsoft 365 / Entra ID](./administrator/microsoft)
+- [Google](/administrator/google/workspace)
+- [Microsoft 365 / Entra ID](/administrator/microsoft/entra-id)
 - [OneLogin](./administrator/onelogin)
 - [Okta](./administrator/okta)
 
@@ -139,8 +139,8 @@ As soon as both directories are filled with employees, they can login to Federat
 For more information :
 
 - About directories refer to [here](./administrator/directories).
-- About provisioning from Google Workspace refer to [here](./administrator/google).
-- About provisioning from Entra ID refer to [here](./administrator/microsoft).
+- About provisioning from Google Workspace refer to [here](/administrator/google/workspace).
+- About provisioning from Entra ID refer to [here](/administrator/microsoft/entra-id).
 
 
 ### Combine directories over multiple companies

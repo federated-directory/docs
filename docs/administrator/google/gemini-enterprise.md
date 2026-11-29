@@ -41,12 +41,13 @@ Both are Google Cloud settings, not Federated Directory settings. Organization p
 
 ## Configuration steps
 
-In Gemini Enterprise, add Federated Directory as a custom MCP server data store (**Apps** ⇒ **Connected data stores**, then choose **Custom MCP server**) and enter the following values:
+Open [Gemini Enterprise](https://console.cloud.google.com/gemini-enterprise) in the Google Cloud console and select the project that hosts your Gemini Enterprise app. Go to **Data stores** and choose **Create data store**. Select **Custom MCP server** as the source. In the **Data** step (_MCP Server Configuration_), select **OAuth 2.0** as authentication method and enter the following values:
 
 | Field                         | Value                                                       |
 | :---------------------------- | :---------------------------------------------------------- |
-| MCP server URL                | `https://api.federated.directory/v2/mcp`                    |
+| MCP Server URL                | `https://api.federated.directory/v2/mcp`                    |
 | Authorization URL             | `https://api.federated.directory/v2/Login/Oauth2/Authorize` |
+| Authorization URL Parameters  | Leave empty                                                 |
 | Token URL                     | `https://api.federated.directory/v2/Login/Oauth2/Token`     |
 | Client ID                     | `f49159f9-fb40-4325-b683-5417b37785d0`                      |
 | Client secret                 | `not-used` (see note below)                                 |
@@ -55,6 +56,8 @@ In Gemini Enterprise, add Federated Directory as a custom MCP server data store 
 | Use HTTP Basic Authentication | Leave the default                                           |
 
 > Federated Directory's Gemini Enterprise integration is a public OAuth client protected by PKCE and has no client secret. Gemini requires the field to be filled in, so enter any value, such as `not-used`. It is not validated.
+
+The wizard also shows the option **Route egress through Agent Gateway**. Leave it unchecked, unless your organization requires all outbound traffic of Gemini Enterprise to go through an Agent Gateway. In that case, allow `api.federated.directory` in the egress policy of that gateway.
 
 After saving, Gemini Enterprise asks you to sign in to Federated Directory and to give consent. Once connected, open the data store and choose **Reload custom actions** to load the Federated Directory tools, and enable the tools you want to make available to your users.
 
@@ -73,5 +76,3 @@ For the list of available tools and their parameters, see the [MCP documentation
 | Login succeeds but no tools show up             | Use **Reload custom actions** on the data store and enable the tools.                                                                      |
 | Login fails with an error about the application | Check that the Client ID, Authorization URL and Token URL are entered exactly as shown above, and that PKCE is enabled.                    |
 | Tools return no contacts                        | The user is not a member of a group that allows Google Gemini Enterprise as an application, or the group doesn't share the requested attributes. |
-
-You can always contact us at <a href="mailto:help@federated.directory">help@federated.directory</a>.

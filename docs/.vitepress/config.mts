@@ -120,6 +120,11 @@ export default defineConfig({
           // Repo README for contributors (dev setup instructions), not
           // user-facing documentation content.
           "README.md",
+          // Redirect stubs for pages that moved - they only forward to the new URL.
+          "administrator/google.md",
+          "administrator/microsoft.md",
+          "teams-app.md",
+          "outlook-add-in.md",
         ],
       }),
     ],
@@ -162,14 +167,14 @@ export default defineConfig({
           {
             text: "Google",
             items: [
-              { text: "SSO & Workspace", link: "/administrator/google" },
+              { text: "SSO & Workspace", link: "/administrator/google/workspace" },
               { text: "Gemini Enterprise", link: "/administrator/google/gemini-enterprise" },
             ],
           },
           {
             text: "Microsoft",
             items: [
-              { text: "SSO & Entra ID", link: "/administrator/microsoft" },
+              { text: "SSO & Entra ID", link: "/administrator/microsoft/entra-id" },
               { text: "Outlook Add-in", link: "/administrator/microsoft/outlook-add-in" },
               { text: "Teams App", link: "/administrator/microsoft/teams-app" },
             ],
@@ -226,14 +231,14 @@ export default defineConfig({
           {
             text: "Google",
             items: [
-              { text: "SSO & Workspace", link: "/administrator/google" },
+              { text: "SSO & Workspace", link: "/administrator/google/workspace" },
               { text: "Gemini Enterprise", link: "/administrator/google/gemini-enterprise" },
             ],
           },
           {
             text: "Microsoft",
             items: [
-              { text: "SSO & Entra ID", link: "/administrator/microsoft" },
+              { text: "SSO & Entra ID", link: "/administrator/microsoft/entra-id" },
               { text: "Outlook Add-in", link: "/administrator/microsoft/outlook-add-in" },
               { text: "Teams App", link: "/administrator/microsoft/teams-app" },
             ],

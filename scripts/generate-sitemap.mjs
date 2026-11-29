@@ -70,8 +70,8 @@ async function generateSitemap() {
     const url = filePathToUrl(filePath);
     const urlLower = url.toLowerCase();
 
-    // Skip redirect stubs for pages that have moved (see docs/public/*.html)
-    if (readFileSync(filePath, 'utf8').includes('<!-- redirect-stub -->')) {
+    // Skip redirect stubs for pages that have moved (they are marked noindex)
+    if (readFileSync(filePath, 'utf8').includes('<meta name="robots" content="noindex">')) {
       return;
     }
     
