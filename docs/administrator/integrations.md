@@ -69,3 +69,5 @@ To register an application:
 Registering an application does not, by itself, grant it access to any data. Access is granted per [group](../groups): when [creating a group](../groups#create-a-group), choose which applications members may log in with and grant access to that group's data — either specific applications, or all applications (including ones registered in the future). This setting cannot be changed after the group is created.
 
 Once enabled for a group, any member of that group can connect a supporting client (such as an MCP client) and sign in interactively; the resulting access is automatically limited to the intersection of the groups they belong to and the groups that enabled that application.
+
+Some applications are built into Federated Directory, such as [Microsoft 365 Copilot](/administrator/microsoft/copilot) and [Google Gemini Enterprise](/administrator/google/gemini-enterprise). You don't need to register these: select them under _Allowed applications_ when creating a group.

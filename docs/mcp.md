@@ -26,7 +26,7 @@ head:
 
 The Federated Directory MCP lets developers and administrators expose **contact and organizational data** to MCP-compatible clients, such as internal assistants, AI agents, and workflow tools.
 
-It implements the [MCP standard](https://modelcontextprotocol.io) using JSON-RPC 2.0, which means any MCP-compatible client — such as Claude, ChatGPT, Cursor, or a custom agent — can connect and start working with your directory data right away.
+It implements the [MCP standard](https://modelcontextprotocol.io) using JSON-RPC 2.0, which means any MCP-compatible client — such as Microsoft 365 Copilot, Claude, ChatGPT, Cursor, or a custom agent — can connect and start working with your directory data right away.
 
 **MCP Endpoint:** `https://api.federated.directory/v2/mcp`
 
@@ -102,6 +102,8 @@ To expose Federated Directory data through the MCP, an administrator first creat
 > A **directory key** (used for automated user provisioning, e.g. from Entra ID or Okta) cannot be used here — it cannot be assigned to a group and has no access to the MCP endpoint. Use a company-level **API key** or an **Application** instead, as described below.
 
 > Create the integration *before* the group: a group's allowed applications can only be set **when the group is created** (or left as the "all applications" wildcard) — they can't be added afterward. Creating the integration first means it's always available to select, regardless of which method you use.
+
+> Using **Microsoft 365 Copilot** or **Google Gemini Enterprise**? These are built-in applications, so you can skip Step 1. Follow [Microsoft 365 Copilot](/administrator/microsoft/copilot) or [Gemini Enterprise](/administrator/google/gemini-enterprise) instead.
 
 ### Step 1: Create your integration
 

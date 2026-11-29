@@ -33,6 +33,8 @@ Although we call this our Microsoft Teams app, it is actually also available fro
 
 From all these Office apps you can search your Federated Directory and start a chat, call or email.
 
+The app also includes an agent for Microsoft 365 Copilot, so your users can ask Copilot to find colleagues or see who someone reports to. See [Microsoft 365 Copilot](/administrator/microsoft/copilot) for the setup.
+
 ## Installation
 
 Our Teams app is called "Federated Directory" and is available via <a href="https://appsource.microsoft.com/en-us/product/office/wa200007331" target="_blank">
