@@ -121,6 +121,7 @@ export default defineConfig({
           // user-facing documentation content.
           "README.md",
           // Redirect stubs for pages that moved - they only forward to the new URL.
+          "administrator/index.md",
           "administrator/google.md",
           "administrator/microsoft.md",
           "teams-app.md",
