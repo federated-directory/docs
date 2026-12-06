@@ -50,12 +50,12 @@ Open [Gemini Enterprise](https://console.cloud.google.com/gemini-enterprise) in 
 | Authorization URL Parameters  | Leave empty                                                 |
 | Token URL                     | `https://api.federated.directory/v2/Login/Oauth2/Token`     |
 | Client ID                     | `f49159f9-fb40-4325-b683-5417b37785d0`                      |
-| Client secret                 | `not-used` (see note below)                                 |
+| Client secret                 | Leave empty                                                 |
 | Scopes                        | `read`                                                      |
 | Use PKCE                      | **Enabled**                                                 |
-| Use HTTP Basic Authentication | Leave the default                                           |
+| Use HTTP Basic Authentication | **Disabled** (see note below)                               |
 
-> Federated Directory's Gemini Enterprise integration is a public OAuth client protected by PKCE and has no client secret. Gemini requires the field to be filled in, so enter any value, such as `not-used`. It is not validated.
+> Federated Directory's Gemini Enterprise integration is a public OAuth client protected by PKCE and has no client secret. Federated Directory expects the Client ID in the body of the token request, so don't enable HTTP Basic authentication.
 
 The wizard also shows the option **Route egress through Agent Gateway**. Leave it unchecked, unless your organization requires all outbound traffic of Gemini Enterprise to go through an Agent Gateway. In that case, allow `api.federated.directory` in the egress policy of that gateway.
 
