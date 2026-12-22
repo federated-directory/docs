@@ -103,7 +103,7 @@ To expose Federated Directory data through the MCP, an administrator first creat
 
 > Create the integration *before* the group: a group's allowed applications can only be set **when the group is created** (or left as the "all applications" wildcard) — they can't be added afterward. Creating the integration first means it's always available to select, regardless of which method you use.
 
-> Using **Microsoft 365 Copilot** or **Google Gemini Enterprise**? These are built-in applications, so you can skip Step 1. Follow [Microsoft 365 Copilot](/administrator/microsoft/copilot) or [Gemini Enterprise](/administrator/google/gemini-enterprise) instead.
+> Using **Microsoft 365 Copilot**, **Google Gemini Enterprise** or **ChatGPT**? These are built-in applications, so you can skip Step 1. Follow [Microsoft 365 Copilot](/administrator/microsoft/copilot), [Gemini Enterprise](/administrator/google/gemini-enterprise) or [ChatGPT](/administrator/openai/chatgpt) instead. To connect ChatGPT as a custom connector with your own application instead, continue below.
 
 ### Step 1: Create your integration
 
@@ -111,7 +111,7 @@ Choose one of the following, depending on whether a person will be authenticatin
 
 #### Option A: OAuth 2.0 application (recommended for interactive clients)
 
-Register an application under **Integrations > Applications** — see [Applications (OAuth 2.0)](/administrator/integrations#applications-oauth-2-0). Give it a descriptive name (for example: `MCP - Internal Assistant`).
+Register an application under **Integrations > Applications** — see [Applications (OAuth 2.0)](/administrator/integrations#applications-oauth-2-0). Give it a descriptive name (for example: `MCP - Internal Assistant`) and add the redirect URI of the MCP client you will connect (see [Step 3](#step-3-configure-your-mcp-client)). Afterwards, copy the application's **Client ID** from its detail page — most MCP clients ask for it.
 
 #### Option B: API key (for unattended/server-to-server integrations)
 
@@ -132,7 +132,23 @@ Use the following settings in your MCP client or integration:
 
 - **Server URL:** `https://api.federated.directory/v2/mcp`
 
-If you set up **OAuth 2.0** (Option A), most MCP-compatible clients will detect the authorization requirements automatically from the server URL alone and walk you through login/consent — no further configuration is needed.
+If you set up **OAuth 2.0** (Option A), MCP-compatible clients discover the authorization endpoints automatically from the server URL and then walk each user through login and consent. Federated Directory does **not** support [Dynamic Client Registration](https://datatracker.ietf.org/doc/html/rfc7591) (DCR), so the client can't register itself. Instead, you provide the application you created in Step 1 as the client:
+
+- **Client ID:** the **Client ID** of your application (copy it from the application's detail page).
+- **Client secret:** leave empty. Applications are public clients secured with PKCE and have no secret.
+- **Redirect URI:** must be registered on the application, exactly as the client uses it (see below).
+
+Clients that try automatic registration first show a warning such as *"This connector does not support Dynamic Client Registration, you must provide client information."* This is expected — choose the option to enter your own client information and fill in the values above.
+
+| Client | Redirect URI to register on the application |
+| :----- | :------------------------------------------ |
+| Claude (claude.ai, Claude Desktop, Cowork) | `https://claude.ai/api/mcp/auth_callback` |
+| ChatGPT (custom connector) | Shown by ChatGPT in the connector's settings. It is either `https://chatgpt.com/connector_platform_oauth_redirect` or a connector-specific `https://chatgpt.com/connector/oauth/<id>` URL. Copy the exact value ChatGPT displays. |
+| Other clients | The OAuth callback URL documented by the client. |
+
+**Claude:** under **Customize > Connectors > Add custom connector** (Team and Enterprise: an Owner adds it under **Organization settings > Connectors**), enter the server URL, set **Sign-in method** to **OAuth**, and choose **Your own OAuth client** to enter the Client ID.
+
+If login fails with `redirect_uri is not registered for this client`, the redirect URI used by the client is missing from the application — add it under **Integrations > Applications**, as described in [Applications (OAuth 2.0)](/administrator/integrations#applications-oauth-2-0).
 
 If you set up an **API key** (Option B), configure your client to send it as a Bearer token:
 

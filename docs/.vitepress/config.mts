@@ -181,6 +181,10 @@ export default defineConfig({
               { text: "Microsoft 365 Copilot", link: "/administrator/microsoft/copilot" },
             ],
           },
+          {
+            text: "OpenAI",
+            items: [{ text: "ChatGPT", link: "/administrator/openai/chatgpt" }],
+          },
           { text: "Okta", link: "/administrator/okta" },
           { text: "OneLogin", link: "/administrator/onelogin" },
           {
@@ -245,6 +249,10 @@ export default defineConfig({
               { text: "Teams App", link: "/administrator/microsoft/teams-app" },
               { text: "Microsoft 365 Copilot", link: "/administrator/microsoft/copilot" },
             ],
+          },
+          {
+            text: "OpenAI",
+            items: [{ text: "ChatGPT", link: "/administrator/openai/chatgpt" }],
           },
           { text: "Okta", link: "/administrator/okta" },
           { text: "OneLogin", link: "/administrator/onelogin" },

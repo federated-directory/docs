@@ -34,7 +34,7 @@ When you sign up, you receive an administrator account in your first directory. 
 2. **Set up single sign-on.** Let users sign in with their existing account via Microsoft, Google, [OpenID Connect](/administrator/oidc) or [SAML 2.0](/administrator/saml).
 3. **Configure your company.** Add your logo, verified domains, session time, custom user attributes and subscription on the [Company](/administrator/company) page.
 4. **Share contacts in groups.** Users share contact data with the members of their [groups](/groups), and each group defines which attributes are shared. Groups can contain members from multiple directories and organizations.
-5. **Roll out the apps.** Give users access from the tools they already use: the [Teams app](/administrator/microsoft/teams-app), the [Outlook add-in](/administrator/microsoft/outlook-add-in), [Microsoft 365 Copilot](/administrator/microsoft/copilot) or [Gemini Enterprise](/administrator/google/gemini-enterprise).
+5. **Roll out the apps.** Give users access from the tools they already use: the [Teams app](/administrator/microsoft/teams-app), the [Outlook add-in](/administrator/microsoft/outlook-add-in), [Microsoft 365 Copilot](/administrator/microsoft/copilot), [Gemini Enterprise](/administrator/google/gemini-enterprise) or [ChatGPT](/administrator/openai/chatgpt).
 6. **Connect other systems.** Create API keys and OAuth 2.0 applications on the [Integrations](/administrator/integrations) page.
 
 ## Administration
@@ -64,6 +64,7 @@ When you sign up, you receive an administrator account in your first directory. 
 - [Outlook add-in](/administrator/microsoft/outlook-add-in) — search the directory while writing an email.
 - [Microsoft 365 Copilot](/administrator/microsoft/copilot) — ask Copilot to find colleagues and contact details.
 - [Gemini Enterprise](/administrator/google/gemini-enterprise) — ask Gemini to find colleagues and contact details.
+- [ChatGPT](/administrator/openai/chatgpt) — ask ChatGPT to find colleagues and contact details.
 
 ## Related
 
