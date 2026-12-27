@@ -1,5 +1,5 @@
 ---
-title: Teams App - Directory in Microsoft 365
+title: Teams App and Copilot Agent - Directory in Microsoft 365
 description: Access your Federated Directory from Teams, Outlook, and Microsoft 365 apps. Search contacts, chat, call, and email from one interface.
 head:
   - - link
@@ -22,7 +22,7 @@ head:
       content: Access your Federated Directory from Teams, Outlook, and Microsoft 365 apps. Search contacts, chat, call, and email from one interface.
 ---
 
-# Microsoft Teams app
+# Microsoft Teams app and Copilot agent
 
 
 Access your Federated Directory directly from within Microsoft Teams.
@@ -80,11 +80,11 @@ This works exactly as described on the [search](/search) documentation page. All
 
 ## Chat
 
-When a chat method is [enabled in a group](/groups), the users are able to initiate a chat directly from the Federated Directory add-in.
+When a chat method is [enabled in a group](/groups), the users are able to initiate a chat directly from the Federated Directory app.
 
 <img src="/images/microsoft-teams-app-mobile-chat.png" alt="Chat directly from our Teams app on mobile" style="border: none; max-width: 200px;"/>
 
-In case our add-in is opened within a desktop or mobile Office app (like Teams or Outlook), a Teams chat is always opened in the app version as well. The same goes when the user is using the web version of Teams or Outlook.
+In case our app is opened within a desktop or mobile Office app (like Teams or Outlook), a Teams chat is always opened in the app version as well. The same goes when the user is using the web version of Teams or Outlook.
 
 ## Email
 
