@@ -47,11 +47,11 @@ If you are on the wrong login page, click the **SWITCH COMPANY** button at the b
 ## Two account types
 
 Federated Directory supports a single sign-on login process, meaning you can use your Google account, Microsoft account or any other company account to login to Federated Directory.
-To do this, click button **LOGIN WITH GOOGLE** or **LOGIN WIH MICROSOFT** or **LOGIN WITH SAML** button. It is possible that not all the buttons are visible on the login landing page. This depends on the way your Federated Directory tenant is configured. Take as an example, page below, which has only Microsoft authentication enabled.
+To do this, click button **LOGIN WITH GOOGLE** or **LOGIN WIH MICROSOFT** or **LOGIN WITH SAML** button. It is possible that not all the buttons are visible on the login landing page. This depends on the way your Federated Directory tenant is configured. Take as an example, the page below, which has Google and Microsoft authentication enabled and also allows logging in with a Federated Directory account.
 
-<img style="width:350px" src="/images/login-page.webp" alt="Login landing page" />
+<img style="width:350px" src="/images/login-page.webp" alt="Login landing page with Google, Microsoft and an email address field" />
 
-We also support the usage of isolated Federated Directory accounts, which is not associated with any Cloud or identity service. You can use it by clicking **LOGIN WITH CREDENTIALS**. To be able to use such type account, your Federated Directory tenant should be configured appropriately and you need to know your username and password.
+We also support the usage of isolated Federated Directory accounts, which is not associated with any Cloud or identity service. If your Federated Directory tenant is configured for it, the login page shows an **email address** field right away, below the single sign-on buttons and separated from them by **or**. You don't need to click a button first. To be able to use such type account, your Federated Directory tenant should be configured appropriately and you need to know your username and password.
 
 ### Single Sign-On
 
@@ -71,7 +71,7 @@ We cannot show you what step 3 looks like as it is a company specific step. If y
 
 ### Login with a Federated Directory account
 
-If you have isolated Federated Directory account with a username and password, the login process is straightforward. First enter your email address and press the **NEXT** button. Enter your password and press the **LOGIN** button.
+If you have isolated Federated Directory account with a username and password, the login process is straightforward. First enter your email address in the field on the login page and press the **NEXT** button. Enter your password and press the **LOGIN** button.
 
 If the email address and password combination don't match, an error will be displayed at the bottom of the screen. If you forgot your credentials, you could reset your password, as shown below.
 
