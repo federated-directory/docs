@@ -71,7 +71,7 @@ We cannot show you what step 3 looks like as it is a company specific step. If y
 
 ### Login with a Federated Directory account
 
-If you have isolated Federated Directory account with a username and password, the login process is straightforward. First enter your email address in the field on the login page and press the **NEXT** button. Enter your password and press the **LOGIN** button.
+If you have isolated Federated Directory account with a username and password, the login process is straightforward. First enter your email address in the field on the login page and press the **NEXT** button. Enter your password and press the **LOGIN** button. Use the eye icon in the password field to show or hide what you type.
 
 If the email address and password combination don't match, an error will be displayed at the bottom of the screen. If you forgot your credentials, you could reset your password, as shown below.
 
@@ -97,4 +97,4 @@ The link in the email will take you to the location below. This is the second st
 
 <img style="width: 350px" src="/images/login-resetpw2.webp " alt="Password policy"/>
  
-Our password policy states that your new password must be between 8 and 30 characters long, with at least one lowercase character, one uppercase character, a number, and one special character.
+Our password policy states that your new password must be between 8 and 30 characters long, with at least one lowercase character, one uppercase character, a number, and one special character. The password is hidden while you type. Use the eye icon in the field to show it.
