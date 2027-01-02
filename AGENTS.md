@@ -201,12 +201,15 @@ To ensure safety and provide the user with full control, all agents MUST adhere 
     - Summarize what was changed and show that the build passed.
     - Explicitly ask the user: "Shall I commit these changes?"
 
-4.  **STEP 4: Commit & Push**:
-    - ONLY after the user provides an explicit "Yes" or "Commit this", you may proceed to run `git add`, `git commit`, and `git push`.
+4.  **STEP 4: Branch, Commit & Push**:
+    - **A pull request is the default.** Work on a branch `<type>/<short-description>` (e.g. `docs/…`, `fix/…`, `chore/…`), never commit directly to `master`. If you are on `master`, create the branch first. Commit straight to `master` only when the developer explicitly says so in the _current_ prompt (e.g. "commit this directly to master").
+    - ONLY after the user provides an explicit "Yes" or "Commit this", you may proceed to run `git add` and `git commit` on that branch.
+    - Push the branch and open the PR (`gh pr create`) only when the developer asks for it, or confirms when you ask "Shall I push the branch and open a PR?". Never push to `master`.
 
 ### CRITICAL GIT SAFETY PROTOCOL
 
 - **NO AUTO-COMMITS**: Never combine code edits and git commits in a single tool call sequence or response turn.
+- **Pull Request by Default**: Changes go to a feature branch and reach `master` through a PR. Direct commits to `master` only on explicit instruction in the current prompt. If a commit was accidentally made on `master`, move it to a branch (`git switch -c <branch>` then `git branch -f master origin/master`) and tell the developer.
 - **Read-Only Default**: You may run read-only git commands (`status`, `log`, `diff`) freely to understand the context.
 - **Explicit Approval**: `git commit` and `git push` require a direct, specific request from the developer in the _current_ prompt.
 - **Verification First**: Always verify changes (run build, check diffs) in Step 2 before moving to Step 3.
